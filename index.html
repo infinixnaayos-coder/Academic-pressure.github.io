@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindfulMatez | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1 class="brand">MindfulMatez</h1>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#support">Support</a>
+      <a href="#signin" class="signin">Sign In</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="left">
+      <img src="https://cdn-icons-png.flaticon.com/512/3851/3851441.png" alt="Brain Pencil Logo" class="logo-brain">
+    </div>
+    <div class="right">
+      <h2>Hi There,</h2>
+      <h1>We are <span>MindfulMatez</span></h1>
+      <p>Dedicated to helping students manage <b>mental health</b> and <b>academic pressure</b> with balance, mindfulness, and community support.</p>
+      <a href="#about" class="btn">CLICK</a>
+      <p class="email">mindfulmatez@gmail.com</p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About the Project</h2>
+    <p class="intro">
+      <b>MindfulMatez</b> is a student-led initiative focused on promoting emotional wellness and balance between school and personal life.
+      We believe that every student deserves peace of mind and confidence in facing challenges.
+    </p>
+
+    <h3>Introduction</h3>
+    <p>
+      In today’s education system, students often face heavy academic pressure due to demanding school requirements, high expectations, and competition.
+      This constant pressure negatively affects their mental health, leading to stress, anxiety, and even burnout.
+      If not addressed, these issues can hinder their overall well-being and academic performance.
+    </p>
+
+    <h3>Purpose</h3>
+    <p>
+      The purpose of this project is to raise awareness about the importance of mental health in relation to academic pressure and to provide students 
+      with coping strategies that will help them achieve a healthier balance between school and personal life.
+    </p>
+
+    <h3>Description</h3>
+    <p>
+      • Conducting seminars and talks on stress management and self-care.<br>
+      • Encouraging relaxation activities such as mindfulness exercises, journaling, or simple breaks during study sessions.<br>
+      • Creating online communities where students can share stories, tips, and motivational thoughts.
+    </p>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Student Life & Academic Pressure</h2>
+    <div class="photo-grid">
+      <div class="photo" data-desc="Students often multitask with gadgets and notes while preparing for exams. Managing time is key.">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Studying with Laptop">
+      </div>
+      <div class="photo" data-desc="Books and materials can become overwhelming. It's important to rest and breathe while studying.">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" alt="Books and Notes">
+      </div>
+      <div class="photo" data-desc="Graduation represents success, but it can also bring stress from academic expectations.">
+        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b" alt="Graduation Cap">
+      </div>
+      <div class="photo" data-desc="Some students feel isolated or burdened by pressure. Reaching out for help is a sign of strength.">
+        <img src="https://images.unsplash.com/photo-1558021212-51b6ecfa0db9" alt="Tired Student">
+      </div>
+      <div class="photo" data-desc="Mindful moments — a reminder that slowing down and breathing deeply can restore peace within.">
+        <img src="https://images.unsplash.com/photo-1518977956815-dee006af91b1" alt="Peaceful Study">
+      </div>
+    </div>
+  </section>
+
+  <section id="support" class="support">
+    <h2>Support</h2>
+    <p>
+      The project seeks support from guidance counselors, teachers, and health advocates. Collaboration with mental health professionals helps create a safe and supportive environment for all students.
+      We also welcome volunteers who are passionate about spreading awareness and kindness in their schools and communities.
+    </p>
+  </section>
+
+  <section id="signin" class="signin-section">
+    <h2>Join MindfulMatez</h2>
+    <p>Sign in to connect with us and receive updates about seminars, events, and new wellness resources.</p>
+    <a href="mailto:mindfulmatez@gmail.com" class="signin-btn"> Contact Us</a>
+  </section>
+
+  <footer>
+    <p>© 2025 MindfulMatez | Promoting Student Wellness 🌿</p>
+  </footer>
+  <section id="signin" class="signin">
+  <h2>Get in Touch</h2>
+  <p>We’d love to hear from you. Sign in to connect and share your thoughts about mental health and student life.</p>
+
+  <form class="contact-form">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="address">Address</label>
+    <input type="text" id="address" name="address" placeholder="Enter your address">
+
+    <label for="number">Contact Number</label>
+    <input type="tel" id="number" name="number" placeholder="Enter your phone number">
+
+    <button type="submit" class="btn">Sign In</button>
+  </form>
+</section>
+
+  <!-- Modal for image description -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <p id="modal-text"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
